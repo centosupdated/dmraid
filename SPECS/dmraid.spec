@@ -7,7 +7,7 @@
 Summary: dmraid (Device-mapper RAID tool and library)
 Name: dmraid
 Version: 1.0.0.rc16
-Release: 21%{?dist}
+Release: 23%{?dist}
 License: GPLv2+
 Group: System Environment/Base
 URL: http://people.redhat.com/heinzm/sw/dmraid
@@ -184,6 +184,12 @@ rm -rf $RPM_BUILD_ROOT
 %ghost /var/cache/logwatch/dmeventd/syslogpattern.txt
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 1.0.0.rc16-23
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.0.0.rc16-22
+- Mass rebuild 2013-12-27
+
 * Wed May 22 2013 Adam Williamson <awilliam@redhat.com> - 1.0.0.rc16-21
 - don't pass kpartx a delimiter when activating sets
 - Resolves: bz#966162
